@@ -1,0 +1,1206 @@
+{
+ "facts": [
+  {
+   "id": "f001",
+   "scope": "home",
+   "key": "dog_profile",
+   "value": "Alex's dog is a 4-year-old border collie mix named Biscuit; she weighs 17 kg and hates thunderstorms."
+  },
+  {
+   "id": "f002",
+   "scope": "home",
+   "key": "dog_vet_vaccines",
+   "value": "Biscuit's annual vaccines are due every March at Clinica Vet Norte; the rabies booster was done on 2026-03-12."
+  },
+  {
+   "id": "f003",
+   "scope": "home",
+   "key": "car_model",
+   "value": "Alex drives a 2016 Mazda 3 hatchback, grey, with 98,000 km on the odometer as of November 2026."
+  },
+  {
+   "id": "f004",
+   "scope": "home",
+   "key": "car_itv_due",
+   "value": "The Mazda's roadworthiness inspection (ITV) expires on 2027-05-20; the appointment is not booked yet."
+  },
+  {
+   "id": "f005",
+   "scope": "home",
+   "key": "thermostat_setting",
+   "value": "Living room thermostat is set to 21 C in winter and 25 C with AC in summer; night mode drops to 18 C."
+  },
+  {
+   "id": "f006",
+   "scope": "home",
+   "key": "robot_vacuum",
+   "value": "The robot vacuum is a Roborock-style unit named Dusty; it runs weekdays at 10:00 and its brush needs replacing every 6 months."
+  },
+  {
+   "id": "f007",
+   "scope": "home",
+   "key": "flat_address",
+   "value": "Alex rents a 2-bedroom flat at Calle Falsa 12, 3B, in the fictional city of Villaverde del Mar; rent is due on the 1st."
+  },
+  {
+   "id": "f008",
+   "scope": "home",
+   "key": "spare_key",
+   "value": "A spare flat key is kept with neighbour Marta in 3A; the building's side-door code is 4821."
+  },
+  {
+   "id": "f009",
+   "scope": "home",
+   "key": "coche_seguro",
+   "value": "El seguro del Mazda es a terceros ampliado con Seguros Faro, 312 EUR al año, y se renueva el 3 de septiembre."
+  },
+  {
+   "id": "f010",
+   "scope": "home",
+   "key": "coche_neumaticos",
+   "value": "Los neumáticos del Mazda son 205/55 R16 y se cambiaron en octubre de 2026; presión: 2,3 bar delante y 2,2 detrás."
+  },
+  {
+   "id": "f011",
+   "scope": "home",
+   "key": "perro_comida",
+   "value": "Biscuit come pienso sin cereales de salmón, 250 g al día repartidos en dos tomas; los premios son de pollo deshidratado."
+  },
+  {
+   "id": "f012",
+   "scope": "home",
+   "key": "perro_paseo",
+   "value": "El paseo largo de Biscuit es a las 7:30 por el parque del Molino; el de la tarde, más corto, a las 19:00."
+  },
+  {
+   "id": "f013",
+   "scope": "home",
+   "key": "plantas_riego",
+   "value": "Las plantas del balcón (albahaca, romero y un limonero enano) se riegan los martes y sábados por la mañana."
+  },
+  {
+   "id": "f014",
+   "scope": "home",
+   "key": "caldera_revision",
+   "value": "La caldera de gas se revisa cada dos años; la última revisión fue en enero de 2026 y la próxima toca en enero de 2028."
+  },
+  {
+   "id": "f015",
+   "scope": "home",
+   "key": "contrato_luz",
+   "value": "El contrato de electricidad es con Luz Aurora, con discriminación horaria; las horas valle van de 00:00 a 08:00."
+  },
+  {
+   "id": "f016",
+   "scope": "home",
+   "key": "cafetera_italiana",
+   "value": "La cafetera de casa es una italiana de 6 tazas; Alex la descalcifica con vinagre blanco cada dos meses."
+  },
+  {
+   "id": "f017",
+   "scope": "network",
+   "key": "nas_atlas",
+   "value": "NAS 'atlas' is a 4-bay storage box at 192.0.2.10 with 2x8 TB in a mirror, used for photos and backups."
+  },
+  {
+   "id": "f018",
+   "scope": "network",
+   "key": "pi_pico",
+   "value": "Raspberry Pi 4 'pico' at 192.0.2.11 runs Pi-hole and the Wireguard server; it boots from a 32 GB SD card."
+  },
+  {
+   "id": "f019",
+   "scope": "network",
+   "key": "minipc_forge",
+   "value": "Mini PC 'forge' at 192.0.2.12 (Ryzen 5, 32 GB RAM) hosts the Docker containers, Gitea and Jellyfin."
+  },
+  {
+   "id": "f020",
+   "scope": "network",
+   "key": "router_nimbus",
+   "value": "The router is a fictional Nimbus AX3000 at 192.0.2.1 on firmware 2.4.7; its admin panel is reachable only from the LAN."
+  },
+  {
+   "id": "f021",
+   "scope": "network",
+   "key": "vlan_iot",
+   "value": "IoT devices live on VLAN 30 (192.0.2.64/26) with no access to the NAS; smart plugs and the thermostat are there."
+  },
+  {
+   "id": "f022",
+   "scope": "network",
+   "key": "wireguard_port",
+   "value": "Wireguard listens on UDP 51822 on pico; peers are Alex's phone and laptop, each with a /32 address."
+  },
+  {
+   "id": "f023",
+   "scope": "network",
+   "key": "internal_dns",
+   "value": "Internal DNS names use the suffix .lab.example.com; atlas.lab.example.com resolves to 192.0.2.10."
+  },
+  {
+   "id": "f024",
+   "scope": "network",
+   "key": "ups_runtime",
+   "value": "A 650 VA UPS powers the NAS and router; it gives about 14 minutes of runtime and shuts atlas down at 20% battery."
+  },
+  {
+   "id": "f025",
+   "scope": "network",
+   "key": "red_mesh_wifi",
+   "value": "El wifi del salón usa dos nodos mesh; el SSID es 'CasaRivera' en 5 GHz y 'CasaRivera-2g' solo para aparatos viejos."
+  },
+  {
+   "id": "f026",
+   "scope": "network",
+   "key": "red_dhcp_rango",
+   "value": "El DHCP reparte direcciones de 192.0.2.100 a 192.0.2.199; los servidores tienen IP fija por debajo de la .50."
+  },
+  {
+   "id": "f027",
+   "scope": "network",
+   "key": "red_backup_nocturno",
+   "value": "La copia nocturna del NAS atlas a un bucket externo se hace a las 03:30 con restic y cifrado."
+  },
+  {
+   "id": "f028",
+   "scope": "network",
+   "key": "red_pihole_listas",
+   "value": "Pi-hole en pico bloquea anuncios con tres listas; la lista blanca incluye el dominio de la tele para que su app no falle."
+  },
+  {
+   "id": "f029",
+   "scope": "network",
+   "key": "red_impresora",
+   "value": "La impresora láser está en 192.0.2.30 con IP reservada; el escáner envía los PDF a una carpeta compartida de atlas."
+  },
+  {
+   "id": "f030",
+   "scope": "network",
+   "key": "red_puertos_abiertos",
+   "value": "En el router solo está abierto el puerto UDP de Wireguard; el SSH de los servidores no se expone a Internet."
+  },
+  {
+   "id": "f031",
+   "scope": "network",
+   "key": "red_ssh_claves",
+   "value": "El acceso SSH a forge y pico es solo con clave ed25519; la autenticación por contraseña está desactivada."
+  },
+  {
+   "id": "f032",
+   "scope": "network",
+   "key": "red_cable_despacho",
+   "value": "Hay un cable Cat6 de 15 metros del router al despacho y un switch gigabit de 8 puertos bajo el escritorio."
+  },
+  {
+   "id": "f033",
+   "scope": "projects",
+   "key": "tidal_version",
+   "value": "Side project 'Tidal' (a tide-and-fishing journal app) is at version 2.3.1, released 2026-10-04; v1 is deprecated."
+  },
+  {
+   "id": "f034",
+   "scope": "projects",
+   "key": "tidal_v1_legacy",
+   "value": "Tidal v1.x stored data in a local SQLite file; v2.0 replaced it with Postgres sync and v1 is no longer supported."
+  },
+  {
+   "id": "f035",
+   "scope": "projects",
+   "key": "gleamlint_release",
+   "value": "'gleam-lint' is a small Rust CLI that checks YAML configs; the latest release is 0.9.2 and it has 41 stars."
+  },
+  {
+   "id": "f036",
+   "scope": "projects",
+   "key": "gull_bot",
+   "value": "A Discord bot called 'Gull' posts tide tables for subscribers every day at 06:00 UTC; it runs on forge in a container."
+  },
+  {
+   "id": "f037",
+   "scope": "projects",
+   "key": "blog_hugo",
+   "value": "Alex's blog is a static site built with Hugo and deployed on every push to main; the theme is a fork of a minimal one."
+  },
+  {
+   "id": "f038",
+   "scope": "projects",
+   "key": "tidal_mobile_stack",
+   "value": "Tidal's mobile client is written in Kotlin with Jetpack Compose; the minimum Android version is 8.0."
+  },
+  {
+   "id": "f039",
+   "scope": "projects",
+   "key": "licenses",
+   "value": "gleam-lint is MIT licensed; Tidal's server code is AGPL-3.0 while the mobile client is Apache-2.0."
+  },
+  {
+   "id": "f040",
+   "scope": "projects",
+   "key": "pebble_idea",
+   "value": "Next side-project idea: 'Pebble', a self-hosted recipe manager with offline import; only a README exists so far."
+  },
+  {
+   "id": "f041",
+   "scope": "projects",
+   "key": "tidal_api_go",
+   "value": "La API de Tidal está escrita en Go con Postgres 15 y expone sus endpoints bajo /api/v2; la v1 se apagó en julio de 2026."
+  },
+  {
+   "id": "f042",
+   "scope": "projects",
+   "key": "gleamlint_roadmap",
+   "value": "La versión 1.0 de gleam-lint añadirá reglas personalizadas y salida SARIF; fecha objetivo: febrero de 2027."
+  },
+  {
+   "id": "f043",
+   "scope": "projects",
+   "key": "gull_comandos",
+   "value": "El bot Gull responde a /marea, /puerto y /alerta; /alerta avisa cuando la bajamar baja de cierto nivel."
+  },
+  {
+   "id": "f044",
+   "scope": "projects",
+   "key": "blog_dominio",
+   "value": "El blog de Alex está en blog.example.com y se publica con Hugo; los borradores viven en una rama llamada 'drafts'."
+  },
+  {
+   "id": "f045",
+   "scope": "projects",
+   "key": "pebble_stack",
+   "value": "Pebble se hará con SvelteKit y SQLite; la idea es que todo corra en un único contenedor pequeño."
+  },
+  {
+   "id": "f046",
+   "scope": "projects",
+   "key": "tidal_usuarios",
+   "value": "Tidal tiene unos 1.200 usuarios activos al mes e ingresos simbólicos; no hay publicidad ni seguimiento."
+  },
+  {
+   "id": "f047",
+   "scope": "projects",
+   "key": "gleamlint_ci",
+   "value": "El CI de gleam-lint usa Gitea Actions en forge y compila para Linux y Windows; los tests tardan unos 4 minutos."
+  },
+  {
+   "id": "f048",
+   "scope": "projects",
+   "key": "tidal_traducciones",
+   "value": "Las cadenas de Tidal se traducen con archivos .po; hay inglés, español y portugués, y el gallego está pendiente."
+  },
+  {
+   "id": "f049",
+   "scope": "devops",
+   "key": "compose_layout",
+   "value": "All services on forge live in /srv/stacks/<name>/compose.yml; volumes are bind-mounted under /srv/data."
+  },
+  {
+   "id": "f050",
+   "scope": "devops",
+   "key": "backup_policy",
+   "value": "Backups follow 3-2-1: nightly restic to atlas, a weekly copy to an offsite bucket, and monthly restore tests."
+  },
+  {
+   "id": "f051",
+   "scope": "devops",
+   "key": "ci_runner",
+   "value": "The Gitea Actions runner is a Docker container on forge with a 2-job concurrency limit and a 30-minute timeout."
+  },
+  {
+   "id": "f052",
+   "scope": "devops",
+   "key": "monitoring_stack",
+   "value": "Monitoring uses Prometheus and Grafana on forge; alerts are sent to a private Matrix room, not by email."
+  },
+  {
+   "id": "f053",
+   "scope": "devops",
+   "key": "cert_renewal",
+   "value": "TLS certificates come from Let's Encrypt via a DNS-01 challenge and renew automatically every 60 days with certbot."
+  },
+  {
+   "id": "f054",
+   "scope": "devops",
+   "key": "git_branching",
+   "value": "Alex uses trunk-based development: short feature branches, squash merges, and tags like v2.3.1 on main."
+  },
+  {
+   "id": "f055",
+   "scope": "devops",
+   "key": "lighthouse_terraform",
+   "value": "The small cloud VM 'lighthouse' (192.0.2.200) is managed with Terraform; the state lives in an encrypted bucket."
+  },
+  {
+   "id": "f056",
+   "scope": "devops",
+   "key": "update_window",
+   "value": "OS updates on servers run Sunday 04:00 via unattended-upgrades; Docker images are pinned by digest and bumped manually."
+  },
+  {
+   "id": "f057",
+   "scope": "devops",
+   "key": "logs_rotacion",
+   "value": "Los logs de Docker se rotan con un límite de 10 MB y 3 archivos por contenedor para que no llenen el disco de forge."
+  },
+  {
+   "id": "f058",
+   "scope": "devops",
+   "key": "secretos_sops",
+   "value": "Los secretos se guardan cifrados con sops y age; la clave privada está solo en un llavero físico, nunca en el repositorio."
+  },
+  {
+   "id": "f059",
+   "scope": "devops",
+   "key": "alertas_disco",
+   "value": "Prometheus avisa por Matrix cuando el disco de forge supera el 85 % o cuando atlas tiene un disco con errores SMART."
+  },
+  {
+   "id": "f060",
+   "scope": "devops",
+   "key": "restore_test",
+   "value": "El primer sábado de cada mes se restaura una carpeta aleatoria de la copia en un directorio temporal para comprobar que funciona."
+  },
+  {
+   "id": "f061",
+   "scope": "devops",
+   "key": "lighthouse_caddy",
+   "value": "La VM lighthouse sirve de proxy inverso público con Caddy; tiene 1 vCPU y 1 GB de RAM."
+  },
+  {
+   "id": "f062",
+   "scope": "devops",
+   "key": "imagenes_digest",
+   "value": "Las imágenes de Docker se fijan por digest; Renovate abre un PR semanal pero Alex lo fusiona a mano tras revisarlo."
+  },
+  {
+   "id": "f063",
+   "scope": "devops",
+   "key": "runner_cache",
+   "value": "El runner de CI mantiene una caché de Cargo de 6 GB en /srv/data/cache; se limpia el día 1 de cada mes."
+  },
+  {
+   "id": "f064",
+   "scope": "devops",
+   "key": "precommit_hooks",
+   "value": "Todos los repos usan pre-commit con rustfmt, gofmt y un escáner de secretos antes de aceptar cada commit."
+  },
+  {
+   "id": "f065",
+   "scope": "finance",
+   "key": "budget_monthly",
+   "value": "Monthly budget for 2026 is 2,400 EUR: rent 850, food 300, transport 120, hobbies 150, savings 500, the rest miscellaneous."
+  },
+  {
+   "id": "f066",
+   "scope": "finance",
+   "key": "budget_travel_2027",
+   "value": "The 2027 travel budget is 1,800 EUR for the whole year, kept separate from the monthly budget."
+  },
+  {
+   "id": "f067",
+   "scope": "finance",
+   "key": "budget_homelab",
+   "value": "Homelab hardware budget is 600 EUR per year; the next planned purchase is a second 8 TB drive for atlas."
+  },
+  {
+   "id": "f068",
+   "scope": "finance",
+   "key": "budget_gaming",
+   "value": "Gaming budget is 40 EUR a month for games and subscriptions; hardware purchases must come from savings."
+  },
+  {
+   "id": "f069",
+   "scope": "finance",
+   "key": "emergency_fund",
+   "value": "Emergency fund target is 6 months of expenses (14,400 EUR); the current balance is 9,100 EUR in a savings account."
+  },
+  {
+   "id": "f070",
+   "scope": "finance",
+   "key": "subscriptions_list",
+   "value": "Active subscriptions: music streaming 10.99 EUR/month, cloud storage 2.99 EUR/month, console online 59.99 EUR/year, VPS 4.50 EUR/month."
+  },
+  {
+   "id": "f071",
+   "scope": "finance",
+   "key": "tax_deadline",
+   "value": "Alex files the income tax return as employee plus side income; the deadline is June 30 and the accountant costs 90 EUR."
+  },
+  {
+   "id": "f072",
+   "scope": "finance",
+   "key": "bank_cards",
+   "value": "Two bank cards: a debit card for daily spending and a prepaid card used only for online subscriptions and travel bookings."
+  },
+  {
+   "id": "f073",
+   "scope": "finance",
+   "key": "presupuesto_coche",
+   "value": "El presupuesto anual del coche es de 1.300 EUR: seguro 312, gasolina 700 y mantenimiento 288."
+  },
+  {
+   "id": "f074",
+   "scope": "finance",
+   "key": "presupuesto_ocio",
+   "value": "El presupuesto de ocio mensual es de 150 EUR: cenas, cine y material de senderismo, sin contar los videojuegos."
+  },
+  {
+   "id": "f075",
+   "scope": "finance",
+   "key": "hucha_regalos",
+   "value": "Para regalos de cumpleaños y Navidad hay una hucha de 25 EUR al mes que se vacía en diciembre."
+  },
+  {
+   "id": "f076",
+   "scope": "finance",
+   "key": "ahorro_2027",
+   "value": "El objetivo de ahorro de 2027 es de 6.000 EUR, con una transferencia automática de 500 EUR el día 28 de cada mes."
+  },
+  {
+   "id": "f077",
+   "scope": "finance",
+   "key": "ingresos_extra",
+   "value": "Los ingresos extra de Tidal y de pequeños encargos suman unos 180 EUR al mes y se declaran como actividad aparte."
+  },
+  {
+   "id": "f078",
+   "scope": "finance",
+   "key": "gasto_perro",
+   "value": "El gasto fijo del perro es de unos 65 EUR al mes entre pienso, antiparasitarios y seguro veterinario."
+  },
+  {
+   "id": "f079",
+   "scope": "finance",
+   "key": "cuotas_portatil",
+   "value": "Quedan 4 cuotas de 45 EUR del portátil financiado sin intereses; la última se paga en marzo de 2027."
+  },
+  {
+   "id": "f080",
+   "scope": "finance",
+   "key": "registro_gastos",
+   "value": "Los gastos se anotan en una hoja de cálculo propia y una app de código abierto; se revisan el domingo por la noche."
+  },
+  {
+   "id": "f081",
+   "scope": "health",
+   "key": "sleep_target",
+   "value": "Alex aims for 7.5 hours of sleep, in bed by 23:00; coffee is cut off after 15:00."
+  },
+  {
+   "id": "f082",
+   "scope": "health",
+   "key": "allergy_info",
+   "value": "Alex is allergic to penicillin and has mild hay fever from April to June, treated with an over-the-counter antihistamine."
+  },
+  {
+   "id": "f083",
+   "scope": "health",
+   "key": "gym_routine",
+   "value": "Gym: strength training Monday, Wednesday and Friday at 18:30 for 45 minutes, on a simple push/pull/legs split."
+  },
+  {
+   "id": "f084",
+   "scope": "health",
+   "key": "running_goal",
+   "value": "Running goal: a 10 km under 55 minutes in the April 2027 city race; the current best is 57:40."
+  },
+  {
+   "id": "f085",
+   "scope": "health",
+   "key": "dentist_visit",
+   "value": "Dentist check-up every 6 months; the next one is on 2027-02-09 at 16:15 with Dr. Lozano."
+  },
+  {
+   "id": "f086",
+   "scope": "health",
+   "key": "back_pain_desk",
+   "value": "Lower-back stiffness from desk work; the physio advised hip stretches and a standing desk for 2 hours a day."
+  },
+  {
+   "id": "f087",
+   "scope": "health",
+   "key": "bp_checkup",
+   "value": "The September 2026 check-up showed normal blood pressure (118/76) and slightly low vitamin D."
+  },
+  {
+   "id": "f088",
+   "scope": "health",
+   "key": "eye_exam",
+   "value": "Alex wears glasses (-1.25 in both eyes) and has an eye exam every 2 years; the last one was in June 2026."
+  },
+  {
+   "id": "f089",
+   "scope": "health",
+   "key": "dieta_habitos",
+   "value": "Dieta sin restricciones, pero intenta comer verdura dos veces al día y limitar los dulces a los fines de semana."
+  },
+  {
+   "id": "f090",
+   "scope": "health",
+   "key": "vitamina_d",
+   "value": "Toma vitamina D de 1000 UI al día de octubre a marzo, según el análisis de septiembre de 2026."
+  },
+  {
+   "id": "f091",
+   "scope": "health",
+   "key": "centro_salud",
+   "value": "El centro de salud es el de la Plaza Mayor; la cita con el médico de cabecera se pide por la app, no por teléfono."
+  },
+  {
+   "id": "f092",
+   "scope": "health",
+   "key": "fisio_sesiones",
+   "value": "Las sesiones de fisio para la espalda son los jueves cada dos semanas a las 19:30 y cuestan 35 EUR."
+  },
+  {
+   "id": "f093",
+   "scope": "health",
+   "key": "meditacion_racha",
+   "value": "Medita 10 minutos por la mañana con una app gratuita; lleva una racha de 41 días seguidos."
+  },
+  {
+   "id": "f094",
+   "scope": "health",
+   "key": "pasos_objetivo",
+   "value": "El objetivo diario es de 8.000 pasos; el reloj deportivo los mide y avisa si Alex lleva una hora sentado."
+  },
+  {
+   "id": "f095",
+   "scope": "health",
+   "key": "vacuna_gripe",
+   "value": "La vacuna de la gripe se pone cada octubre en la farmacia; la de este año fue el 18 de octubre de 2026."
+  },
+  {
+   "id": "f096",
+   "scope": "health",
+   "key": "cafeina_limite",
+   "value": "Máximo dos cafés al día; después de las 15:00 solo toma infusiones o café descafeinado."
+  },
+  {
+   "id": "f097",
+   "scope": "gaming",
+   "key": "console_orbit",
+   "value": "Main console is a fictional 'Orbit X' with a 1 TB internal SSD; 640 GB is used, so older games get archived."
+  },
+  {
+   "id": "f098",
+   "scope": "gaming",
+   "key": "mouse_wired_kestrel",
+   "value": "The desk mouse is a wired Kestrel M1 (59 g, 16,000 DPI) used for shooters; its cable was replaced in August."
+  },
+  {
+   "id": "f099",
+   "scope": "gaming",
+   "key": "mouse_wireless_kestrel",
+   "value": "The travel mouse is a wireless Kestrel W2 with a 70-hour battery; it pairs by Bluetooth or USB dongle."
+  },
+  {
+   "id": "f100",
+   "scope": "gaming",
+   "key": "current_game",
+   "value": "Currently playing 'Starfall Frontier', a co-op space survival game, about 85 hours in, with friends on Thursdays."
+  },
+  {
+   "id": "f101",
+   "scope": "gaming",
+   "key": "backlog_games",
+   "value": "Backlog highlights: 'Hollow Lantern', 'Cogwork Kingdoms' and 'Tide of Embers'; none started yet."
+  },
+  {
+   "id": "f102",
+   "scope": "gaming",
+   "key": "controller_pads",
+   "value": "The main controller is an 'Orbit Pro' pad with back paddles; the second pad, a basic one, has stick drift."
+  },
+  {
+   "id": "f103",
+   "scope": "gaming",
+   "key": "headset_echo",
+   "value": "The headset is a closed-back 'Echo H5', 50 ohm, USB; it is used for voice chat and the mic has noise cancelling."
+  },
+  {
+   "id": "f104",
+   "scope": "gaming",
+   "key": "gaming_schedule",
+   "value": "Gaming sessions are mostly Thursday evening (co-op) and Sunday afternoon; weekdays are limited to 1 hour."
+  },
+  {
+   "id": "f105",
+   "scope": "gaming",
+   "key": "juego_anterior",
+   "value": "Antes de Starfall Frontier, Alex jugaba a 'Ruta Salvaje', un juego de coches en mundo abierto que completó al 100 %."
+  },
+  {
+   "id": "f106",
+   "scope": "gaming",
+   "key": "suscripcion_consola",
+   "value": "La suscripción online de la consola cuesta 59,99 EUR al año y se renueva el 14 de noviembre."
+  },
+  {
+   "id": "f107",
+   "scope": "gaming",
+   "key": "disco_externo_consola",
+   "value": "La consola Orbit X tiene un disco externo de 2 TB por USB para juegos antiguos, formateado para la consola."
+  },
+  {
+   "id": "f108",
+   "scope": "gaming",
+   "key": "raton_bolt_viejo",
+   "value": "El ratón antiguo, un Bolt 500 con cable y 110 g, está guardado en un cajón y se usa solo si falla el Kestrel."
+  },
+  {
+   "id": "f109",
+   "scope": "gaming",
+   "key": "teclado_mecanico",
+   "value": "El teclado del escritorio es mecánico de 75 % con interruptores lineales rojos y va conectado por cable."
+  },
+  {
+   "id": "f110",
+   "scope": "gaming",
+   "key": "grupo_coop",
+   "value": "El grupo de cooperativo son tres amigos y Alex; hablan por un servidor de chat privado llamado 'La Torre'."
+  },
+  {
+   "id": "f111",
+   "scope": "gaming",
+   "key": "cartuchos_retro",
+   "value": "Alex colecciona cartuchos retro: tiene 23 de una portátil de los 90 y el más valioso es un RPG japonés."
+  },
+  {
+   "id": "f112",
+   "scope": "gaming",
+   "key": "limite_precio_juegos",
+   "value": "Alex no compra juegos de más de 40 EUR en el lanzamiento; espera a las rebajas, que suelen bajar el precio un 50 %."
+  },
+  {
+   "id": "f113",
+   "scope": "travel",
+   "key": "next_trip_porto",
+   "value": "Next trip: fictional city 'Porto Azul' from 2027-04-22 to 04-27; flight booked with Skyline Air for 148 EUR."
+  },
+  {
+   "id": "f114",
+   "scope": "travel",
+   "key": "passport_expiry",
+   "value": "Alex's passport expires on 2028-08-15; the national ID card expires on 2029-01-30."
+  },
+  {
+   "id": "f115",
+   "scope": "travel",
+   "key": "travel_style",
+   "value": "Travel style: carry-on only (10 kg bag), cheap hostels or small apartments, and public transport instead of taxis."
+  },
+  {
+   "id": "f116",
+   "scope": "travel",
+   "key": "hiking_plan",
+   "value": "Planned hike: a 3-day coastal trail in the fictional region 'Costa Verde' in September 2027, about 60 km."
+  },
+  {
+   "id": "f117",
+   "scope": "travel",
+   "key": "last_trip_neustadt",
+   "value": "Last trip was to the fictional 'Neustadt' in October 2026: 4 days, 520 EUR in total, trains booked ahead."
+  },
+  {
+   "id": "f118",
+   "scope": "travel",
+   "key": "travel_insurance",
+   "value": "Travel insurance is a yearly policy with Cobertura Mundi at 49 EUR; it covers medical expenses up to 100,000 EUR."
+  },
+  {
+   "id": "f119",
+   "scope": "travel",
+   "key": "skyline_miles",
+   "value": "Alex has 7,400 miles with Skyline Air; they expire on 2027-12-31 unless there is activity on the account."
+  },
+  {
+   "id": "f120",
+   "scope": "travel",
+   "key": "dog_sitter",
+   "value": "When traveling, Biscuit stays with a friend, Lucia, who lives 10 minutes away; Alex pays 15 EUR a day for her care."
+  },
+  {
+   "id": "f121",
+   "scope": "travel",
+   "key": "viaje_equipaje",
+   "value": "La lista de equipaje fija incluye cargador universal, chubasquero ligero, botiquín pequeño y el ratón inalámbrico de viaje."
+  },
+  {
+   "id": "f122",
+   "scope": "travel",
+   "key": "viaje_ruta_verano",
+   "value": "Para la escapada de verano en coche, la ruta es Villaverde del Mar - Sierra Clara, unos 320 km con una parada en Cuatro Ríos."
+  },
+  {
+   "id": "f123",
+   "scope": "travel",
+   "key": "viaje_alojamiento",
+   "value": "Prefiere apartamentos con cocina; reserva con cancelación gratuita y paga con la tarjeta prepago, nunca con la de débito."
+  },
+  {
+   "id": "f124",
+   "scope": "travel",
+   "key": "viaje_alertas_vuelo",
+   "value": "Tiene alertas de precio para Porto Azul; compraría otro vuelo si el ida y vuelta baja de 120 EUR."
+  },
+  {
+   "id": "f125",
+   "scope": "travel",
+   "key": "viaje_idiomas",
+   "value": "Alex habla inglés fluido y algo de portugués; en los viajes usa una app de traducción sin conexión."
+  },
+  {
+   "id": "f126",
+   "scope": "travel",
+   "key": "viaje_esim",
+   "value": "En el extranjero usa una eSIM de datos de 5 GB por 12 EUR, porque el roaming de su operadora sale caro."
+  },
+  {
+   "id": "f127",
+   "scope": "travel",
+   "key": "viaje_fotos",
+   "value": "En los viajes hace fotos con una cámara compacta y las vuelca a atlas por la noche; las mejores van al blog."
+  },
+  {
+   "id": "f128",
+   "scope": "travel",
+   "key": "viaje_aurora",
+   "value": "El viaje pendiente de la lista es ver la aurora boreal, sin fecha; el presupuesto estimado supera los 1.500 EUR."
+  },
+  {
+   "id": "f129",
+   "scope": "work",
+   "key": "job_title",
+   "value": "Alex works as a backend engineer at 'Brightloop Systems', a mid-size fictional logistics software company."
+  },
+  {
+   "id": "f130",
+   "scope": "work",
+   "key": "work_schedule",
+   "value": "Hybrid schedule: office on Tuesday and Thursday, remote the other days; the standup is at 09:45 every day."
+  },
+  {
+   "id": "f131",
+   "scope": "work",
+   "key": "work_stack",
+   "value": "Day-job stack: Java 21, Spring Boot, Kafka and PostgreSQL; the team deploys to Kubernetes on a shared cluster."
+  },
+  {
+   "id": "f132",
+   "scope": "work",
+   "key": "manager_oneone",
+   "value": "Alex's manager is Dana Whitfield; one-to-ones are every second Monday at 11:00."
+  },
+  {
+   "id": "f133",
+   "scope": "work",
+   "key": "oncall_rotation",
+   "value": "On-call is one week every six weeks; the next shift starts on 2027-01-18 and pays 180 EUR extra."
+  },
+  {
+   "id": "f134",
+   "scope": "work",
+   "key": "work_laptop_rule",
+   "value": "The work laptop is company-owned and must never be used for side projects; Alex uses a personal one for those."
+  },
+  {
+   "id": "f135",
+   "scope": "work",
+   "key": "salary_review",
+   "value": "Salary reviews happen each April; last time Alex asked for a 6% raise and got 4%."
+  },
+  {
+   "id": "f136",
+   "scope": "work",
+   "key": "vacation_days",
+   "value": "Alex has 23 vacation days per year; 9 are still unused as of December 2026 and expire on March 31."
+  },
+  {
+   "id": "f137",
+   "scope": "work",
+   "key": "trabajo_equipo",
+   "value": "El equipo del trabajo tiene seis personas; el proyecto actual es un módulo de rutas de reparto que sale en febrero de 2027."
+  },
+  {
+   "id": "f138",
+   "scope": "work",
+   "key": "trabajo_vpn",
+   "value": "Para teletrabajar hay que conectar a la VPN de la empresa; no se puede usar a la vez que el Wireguard personal."
+  },
+  {
+   "id": "f139",
+   "scope": "work",
+   "key": "trabajo_formacion",
+   "value": "La empresa da 800 EUR al año para formación; Alex piensa usarlos en el examen de una certificación de Kubernetes."
+  },
+  {
+   "id": "f140",
+   "scope": "work",
+   "key": "trabajo_contrato",
+   "value": "El contrato es indefinido con jornada de 38 horas semanales; el salario bruto es de 42.000 EUR al año."
+  },
+  {
+   "id": "f141",
+   "scope": "work",
+   "key": "trabajo_sin_reuniones",
+   "value": "Los miércoles no se programan reuniones por una norma del equipo; es el día de trabajo sin interrupciones."
+  },
+  {
+   "id": "f142",
+   "scope": "work",
+   "key": "trabajo_companera",
+   "value": "La compañera de confianza en el trabajo es Nora Ibáñez, que lleva el servicio de pagos."
+  },
+  {
+   "id": "f143",
+   "scope": "work",
+   "key": "trabajo_tickets",
+   "value": "Los tickets se llevan en un tablero con columnas Backlog, En curso, Revisión y Hecho; el límite de En curso es 3."
+  },
+  {
+   "id": "f144",
+   "scope": "work",
+   "key": "trabajo_trayecto",
+   "value": "Ir a la oficina cuesta 40 minutos en tren; el abono mensual es de 54 EUR y la empresa paga la mitad."
+  },
+  {
+   "id": "f145",
+   "scope": "preferences",
+   "key": "editor_pref",
+   "value": "Alex's editor is Neovim with a minimal config; he uses VS Code only for pair programming and remote debugging."
+  },
+  {
+   "id": "f146",
+   "scope": "preferences",
+   "key": "theme_font",
+   "value": "Prefers dark low-contrast themes, the Gruvbox palette everywhere, and the JetBrains Mono font at 13 pt."
+  },
+  {
+   "id": "f147",
+   "scope": "preferences",
+   "key": "assistant_style",
+   "value": "For AI assistants: wants concise answers, code first and explanation after, and no emojis."
+  },
+  {
+   "id": "f148",
+   "scope": "preferences",
+   "key": "music_coding",
+   "value": "Listens to instrumental post-rock and lo-fi while coding; vocals are distracting when debugging."
+  },
+  {
+   "id": "f149",
+   "scope": "preferences",
+   "key": "hobby_street_photo",
+   "value": "Hobby: street photography on weekends with a compact camera; edits only with open-source tools."
+  },
+  {
+   "id": "f150",
+   "scope": "preferences",
+   "key": "hobby_sourdough",
+   "value": "Hobby: bakes sourdough on Saturdays; the starter is called 'Gerald' and is 3 years old."
+  },
+  {
+   "id": "f151",
+   "scope": "preferences",
+   "key": "food_pref",
+   "value": "Food: vegetarian on weekdays, fish on weekends; hates cilantro and loves spicy noodles."
+  },
+  {
+   "id": "f152",
+   "scope": "preferences",
+   "key": "commit_style",
+   "value": "Commit messages follow Conventional Commits in English, even for Spanish-speaking projects."
+  },
+  {
+   "id": "f153",
+   "scope": "preferences",
+   "key": "pref_idioma",
+   "value": "Para charlar con asistentes prefiere español informal; el código, los commits y la documentación van en inglés."
+  },
+  {
+   "id": "f154",
+   "scope": "preferences",
+   "key": "pref_terminal",
+   "value": "El terminal es Alacritty con tmux y zsh; el prompt es mínimo y muestra solo la rama de git y el código de salida."
+  },
+  {
+   "id": "f155",
+   "scope": "preferences",
+   "key": "pref_lectura",
+   "value": "Lee ciencia ficción en papel por la noche; ahora está con una novela inventada, 'Los faros del abismo'."
+  },
+  {
+   "id": "f156",
+   "scope": "preferences",
+   "key": "pref_cafe",
+   "value": "Le gusta el café de tueste medio, molido al momento; la marca favorita es 'Altiplano' en grano."
+  },
+  {
+   "id": "f157",
+   "scope": "preferences",
+   "key": "pref_notificaciones",
+   "value": "Silencia las notificaciones del móvil a partir de las 22:00, salvo llamadas de favoritos y alertas del servidor."
+  },
+  {
+   "id": "f158",
+   "scope": "preferences",
+   "key": "pref_passwords",
+   "value": "Usa un gestor de contraseñas de código abierto con base local sincronizada por Syncthing, y 2FA con llave física."
+  },
+  {
+   "id": "f159",
+   "scope": "preferences",
+   "key": "pref_horario",
+   "value": "Es persona de mañanas: su mejor concentración va de 7:00 a 11:00 y deja las tareas fáciles para la tarde."
+  },
+  {
+   "id": "f160",
+   "scope": "preferences",
+   "key": "pref_baloncesto",
+   "value": "Sigue el baloncesto, no el fútbol; ve los partidos del equipo local los sábados con cena casera."
+  }
+ ],
+ "vaccines": [
+  {
+   "id": "v001",
+   "symptom": "Home devices lose internet after pico reboots.",
+   "root_cause": "Pi-hole container started before the network was up, so DHCP handed out a dead DNS server.",
+   "fix": "Added restart: unless-stopped and a systemd network-online dependency; set the router's fallback DNS to 192.0.2.1."
+  },
+  {
+   "id": "v002",
+   "symptom": "Nightly backup fails with 'no space left on device'.",
+   "root_cause": "The restic cache and old snapshots filled the atlas pool to 100%.",
+   "fix": "Ran restic forget --prune with keep-daily 7 and moved the cache to the forge SSD."
+  },
+  {
+   "id": "v003",
+   "symptom": "Browser shows an expired certificate on the blog subdomain.",
+   "root_cause": "The DNS-01 challenge failed because the DNS provider API token had been rotated.",
+   "fix": "Updated the token in the sops file, re-ran certbot renew, and added an alert 14 days before expiry."
+  },
+  {
+   "id": "v004",
+   "symptom": "forge disk hits 100% and containers start crashing.",
+   "root_cause": "Unrotated Docker JSON logs had grown to 40 GB.",
+   "fix": "Set log max-size 10m and max-file 3 in daemon.json and ran docker system prune."
+  },
+  {
+   "id": "v005",
+   "symptom": "Phone connects to Wireguard but no traffic flows.",
+   "root_cause": "MTU 1420 was too high behind the mobile carrier and AllowedIPs lacked 192.0.2.0/24.",
+   "fix": "Set MTU 1380 on the peer and added 192.0.2.0/24 to AllowedIPs."
+  },
+  {
+   "id": "v006",
+   "symptom": "The gleam-lint CI job times out after 30 minutes.",
+   "root_cause": "The Cargo cache volume had been wiped, forcing a full rebuild each run.",
+   "fix": "Mounted a persistent cache directory and raised the timeout to 40 minutes as a safety margin."
+  },
+  {
+   "id": "v007",
+   "symptom": "Tidal v2 upgrade crashes at startup for long-time users.",
+   "root_cause": "Migration 0014 assumed non-null timestamps but imported v1 rows had nulls.",
+   "fix": "Added a backfill step before the NOT NULL constraint and a test using a v1 fixture."
+  },
+  {
+   "id": "v008",
+   "symptom": "The Discord bot posts the tide table twice.",
+   "root_cause": "Two container instances ran because a compose service rename left the old one orphaned.",
+   "fix": "Removed the orphan with docker compose up --remove-orphans."
+  },
+  {
+   "id": "v009",
+   "symptom": "Blog build fails with 'template not found'.",
+   "root_cause": "The theme git submodule was not fetched in the CI checkout.",
+   "fix": "Enabled submodules: recursive in the workflow checkout step."
+  },
+  {
+   "id": "v010",
+   "symptom": "NAS shuts down unexpectedly during a short power cut.",
+   "root_cause": "The UPS threshold was set to 50% and the NUT client was misconfigured.",
+   "fix": "Set the threshold to 20% and verified it with a simulated power cut."
+  },
+  {
+   "id": "v011",
+   "symptom": "The second gamepad moves the cursor by itself.",
+   "root_cause": "Worn analog stick potentiometer plus dust.",
+   "fix": "Cleaned with isopropyl alcohol and raised the deadzone to 12%; a replacement stick module is the long-term fix."
+  },
+  {
+   "id": "v012",
+   "symptom": "Console says storage is full although few games are installed.",
+   "root_cause": "Captured video clips and shader caches filled the internal SSD.",
+   "fix": "Moved clips to the external disk and cleared the cache."
+  },
+  {
+   "id": "v013",
+   "symptom": "Work consumer lag keeps growing after a deploy.",
+   "root_cause": "The consumer group kept rebalancing because session.timeout.ms was too low.",
+   "fix": "Raised session.timeout.ms to 30000 and lowered max.poll.records to 200."
+  },
+  {
+   "id": "v014",
+   "symptom": "Cannot SSH into pico after a config change.",
+   "root_cause": "A typo in the AllowUsers line of sshd_config rejected every login, and password auth was already off.",
+   "fix": "Fixed it from a monitor and keyboard; now always run sshd -t before reloading."
+  },
+  {
+   "id": "v015",
+   "symptom": "Commit signing fails in CI.",
+   "root_cause": "The signing key's passphrase prompt cannot run in a non-interactive shell.",
+   "fix": "Switched to SSH signing keys stored as a CI secret, without passphrase prompt."
+  },
+  {
+   "id": "v016",
+   "symptom": "Jellyfin stutters on the living-room TV.",
+   "root_cause": "It was transcoding on the CPU because hardware acceleration was not passed to the container.",
+   "fix": "Mapped /dev/dri into the container and enabled VAAPI in the Jellyfin settings."
+  },
+  {
+   "id": "v017",
+   "symptom": "Printer shows as offline after a router update.",
+   "root_cause": "The DHCP reservation was lost and the printer's IP changed from .30.",
+   "fix": "Re-created the reservation and set the printer to a static address."
+  },
+  {
+   "id": "v018",
+   "symptom": "The Mazda would not start after a week parked at the airport.",
+   "root_cause": "The hardwired dashcam had no voltage cutoff and drained the battery.",
+   "fix": "Installed a low-voltage cutoff at 12.0 V and jump-started the car."
+  },
+  {
+   "id": "v019",
+   "symptom": "Biscuit scratches constantly and has red patches.",
+   "root_cause": "One monthly flea treatment was skipped.",
+   "fix": "Gave the treatment, washed her bedding, and set a monthly calendar reminder."
+  },
+  {
+   "id": "v020",
+   "symptom": "Home network access breaks while on the work VPN.",
+   "root_cause": "The company VPN pushes a route that conflicts with 192.0.2.0/24.",
+   "fix": "Disconnect Wireguard first and ask IT for split-tunnel exclusions."
+  },
+  {
+   "id": "v021",
+   "symptom": "restic dice 'wrong password' al restaurar una copia.",
+   "root_cause": "La variable de entorno apuntaba a un archivo de contraseña antiguo tras rotar la clave.",
+   "fix": "Se actualizó el archivo y se guardó una copia de la clave en el llavero físico."
+  },
+  {
+   "id": "v022",
+   "symptom": "Gitea devuelve error 502 tras actualizar.",
+   "root_cause": "El contenedor tardó en migrar la base de datos y Caddy marcó el servicio como caído.",
+   "fix": "Se añadió un healthcheck y un reintento en el proxy."
+  },
+  {
+   "id": "v023",
+   "symptom": "pico no arranca tras un corte de luz.",
+   "root_cause": "Tarjeta SD corrupta por la escritura constante de logs.",
+   "fix": "Se reinstaló desde la imagen de respaldo y los logs pasan a tmpfs."
+  },
+  {
+   "id": "v024",
+   "symptom": "Los enchufes inteligentes no se conectan al wifi.",
+   "root_cause": "La VLAN 30 solo permite 2,4 GHz y el SSID de 5 GHz con band steering los confundía.",
+   "fix": "Se creó un SSID aparte solo de 2,4 GHz para los aparatos."
+  },
+  {
+   "id": "v025",
+   "symptom": "Llegan cientos de alertas de Matrix de golpe.",
+   "root_cause": "Una regla sin cláusula 'for' saltaba con picos de un segundo.",
+   "fix": "Se añadió for: 5m y agrupación por instancia en Alertmanager."
+  },
+  {
+   "id": "v026",
+   "symptom": "Tidal muestra las mareas con una hora de desfase.",
+   "root_cause": "El servidor guardaba la hora local y fallaba con el cambio de horario de verano.",
+   "fix": "Todo se guarda en UTC y se convierte en el cliente."
+  },
+  {
+   "id": "v027",
+   "symptom": "gleam-lint falla en Windows con las rutas de archivos.",
+   "root_cause": "Se escribían separadores '/' a mano en lugar de usar Path.",
+   "fix": "Se sustituyó por PathBuf y se añadió un test en el CI de Windows."
+  },
+  {
+   "id": "v028",
+   "symptom": "Las imágenes del blog salen rotas.",
+   "root_cause": "Rutas absolutas con el dominio antiguo.",
+   "fix": "Se usaron rutas relativas y un shortcode de Hugo para las imágenes."
+  },
+  {
+   "id": "v029",
+   "symptom": "El contenedor no puede escribir en /srv/data.",
+   "root_cause": "El proceso del contenedor usaba el UID 1000 y la carpeta pertenecía a root.",
+   "fix": "chown 1000:1000 de la carpeta y se fijó user en el compose."
+  },
+  {
+   "id": "v030",
+   "symptom": "atlas.lab.example.com no resuelve desde el portátil con Wireguard.",
+   "root_cause": "El peer no tenía la IP de Pi-hole como DNS y usaba el del móvil.",
+   "fix": "Se añadió DNS = 192.0.2.11 en la configuración del peer."
+  },
+  {
+   "id": "v031",
+   "symptom": "La consola muestra NAT estricto en el cooperativo.",
+   "root_cause": "Doble NAT porque el mesh estaba en modo router.",
+   "fix": "Se puso el mesh en modo punto de acceso."
+  },
+  {
+   "id": "v032",
+   "symptom": "Los amigos no oyen el micrófono en el chat de voz.",
+   "root_cause": "El sistema cambió el dispositivo de entrada por defecto al conectar el monitor.",
+   "fix": "Se fijó el micrófono de los cascos en la configuración de la consola."
+  },
+  {
+   "id": "v033",
+   "symptom": "Se enciende el testigo de presión de neumáticos del coche.",
+   "root_cause": "Tras cambiar los neumáticos no se recalibró el sensor.",
+   "fix": "Se infló a 2,3 bar y se reinició el sistema de presión desde el menú."
+  },
+  {
+   "id": "v034",
+   "symptom": "Dolor lumbar tras semanas de teletrabajo.",
+   "root_cause": "Silla demasiado baja y pantalla fuera del eje.",
+   "fix": "Se subió el asiento, se elevó el monitor y se retomaron los estiramientos de cadera."
+  },
+  {
+   "id": "v035",
+   "symptom": "La cafetera italiana no sube el café.",
+   "root_cause": "La junta estaba seca y el filtro tenía cal.",
+   "fix": "Se cambió la junta y se descalcificó con vinagre blanco."
+  },
+  {
+   "id": "v036",
+   "symptom": "Aparecen eventos duplicados en el calendario.",
+   "root_cause": "Dos cuentas sincronizaban el mismo calendario compartido.",
+   "fix": "Se desactivó la sincronización en una de las dos cuentas."
+  },
+  {
+   "id": "v037",
+   "symptom": "El gestor de contraseñas muestra conflictos de sincronización.",
+   "root_cause": "Syncthing sincronizó la base mientras estaba abierta en dos dispositivos.",
+   "fix": "Se activó el versionado y se cierra la app antes de sincronizar."
+  },
+  {
+   "id": "v038",
+   "symptom": "La copia nocturna no se ejecutó.",
+   "root_cause": "cron no cargaba el PATH y no encontraba restic.",
+   "fix": "Se usó la ruta absoluta del binario y se migró a un timer de systemd."
+  },
+  {
+   "id": "v039",
+   "symptom": "La eSIM no tiene datos al llegar al destino.",
+   "root_cause": "Faltaba activar la itinerancia de datos en la eSIM y la APN era la incorrecta.",
+   "fix": "Se activó el roaming solo en la eSIM y se puso la APN del proveedor."
+  },
+  {
+   "id": "v040",
+   "symptom": "Un pod del trabajo se reinicia con OOMKilled.",
+   "root_cause": "El heap de Java superaba el límite de memoria del contenedor.",
+   "fix": "Se fijó -XX:MaxRAMPercentage=70 y se subió el límite a 1 GiB."
+  }
+ ]
+}

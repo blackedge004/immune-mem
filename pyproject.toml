@@ -1,0 +1,82 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "immune-mem"
+version = "0.2.0"
+description = "Local-first bi-temporal AI agent memory, failure-vaccine immune system, and disk-verified evidence graph over MCP and SQLite FTS5."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "blackedge004" }]
+keywords = [
+    "ai-agent",
+    "memory",
+    "mcp",
+    "sqlite",
+    "fts5",
+    "bi-temporal",
+    "prompt-injection",
+    "local-first",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+semantic = [
+    "onnxruntime>=1.17",
+    "tokenizers>=0.15",
+    "numpy>=1.24",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "bandit>=1.7",
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://github.com/blackedge004/immune-mem"
+Repository = "https://github.com/blackedge004/immune-mem"
+Issues = "https://github.com/blackedge004/immune-mem/issues"
+Changelog = "https://github.com/blackedge004/immune-mem/blob/main/CHANGELOG.md"
+
+[project.scripts]
+immune-mem = "immune_mem.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP", "SIM", "S"]
+ignore = ["S101", "SIM905"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S108", "S603", "S607"]
+"benchmarks/**" = ["S603", "SIM117"]
+
+[tool.bandit]
+targets = ["src"]
+skips = []

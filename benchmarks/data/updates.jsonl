@@ -1,0 +1,50 @@
+{"id": "u001", "scope": "home", "key": "car_odometer", "value": "The Mazda passed 104,000 km this week.", "updates": "f003"}
+{"id": "u002", "scope": "home", "key": "dog_weight", "value": "La perra ha adelgazado y ahora pesa 16 kg.", "updates": "f001"}
+{"id": "u003", "scope": "home", "key": "inspection_booked", "value": "ITV appointment for the car booked for 2027-05-12 at 9:30.", "updates": "f004"}
+{"id": "u004", "scope": "home", "key": "calefaccion", "value": "El termostato del salón pasa a 20 grados en invierno para gastar menos.", "updates": "f005"}
+{"id": "u005", "scope": "home", "key": "insurance_switch", "value": "Car insurance moved to Seguros Delta, 280 EUR a year.", "updates": "f009"}
+{"id": "u006", "scope": "home", "key": "pienso_nuevo", "value": "Biscuit come ahora pienso de cordero, 230 g al día.", "updates": "f011"}
+{"id": "u007", "scope": "home", "key": "side_door_code", "value": "The building's side-door code was changed to 7730.", "updates": "f008"}
+{"id": "u008", "scope": "home", "key": "tarifa_electrica", "value": "Cambio de compañía de luz: ahora con Energía Norte y precio fijo.", "updates": "f015"}
+{"id": "u009", "scope": "network", "key": "nas_disks", "value": "atlas now has 2x16 TB drives in a mirror.", "updates": "f017"}
+{"id": "u010", "scope": "network", "key": "router_firmware", "value": "Router updated to firmware 2.5.0.", "updates": "f020"}
+{"id": "u011", "scope": "network", "key": "vpn_puerto", "value": "Wireguard escucha ahora en el puerto UDP 443.", "updates": "f022"}
+{"id": "u012", "scope": "network", "key": "wifi_nombre", "value": "El SSID del wifi de casa pasa a llamarse 'CasaRivera6'.", "updates": "f025"}
+{"id": "u013", "scope": "network", "key": "printer_ip", "value": "The laser printer moved to 192.0.2.35.", "updates": "f029"}
+{"id": "u014", "scope": "network", "key": "copia_hora", "value": "La copia nocturna de atlas se adelanta a las 02:00.", "updates": "f027"}
+{"id": "u015", "scope": "projects", "key": "tidal_release", "value": "Tidal 2.4.0 was released on 2026-12-20.", "updates": "f033"}
+{"id": "u016", "scope": "projects", "key": "linter_version", "value": "Publicada la 0.10.0 de gleam-lint, ya con 60 estrellas.", "updates": "f035"}
+{"id": "u017", "scope": "projects", "key": "blog_engine", "value": "The blog was migrated from Hugo to Astro.", "updates": "f037"}
+{"id": "u018", "scope": "projects", "key": "pebble_tecnologia", "value": "Al final Pebble se hace con Django y Postgres, no con SvelteKit.", "updates": "f045"}
+{"id": "u019", "scope": "projects", "key": "android_minimum", "value": "Tidal's mobile client now needs Android 10 or newer.", "updates": "f038"}
+{"id": "u020", "scope": "projects", "key": "usuarios_app", "value": "Tidal llega ya a 2.000 usuarios activos al mes.", "updates": "f046"}
+{"id": "u021", "scope": "devops", "key": "runner_limits", "value": "The CI runner now allows 4 parallel jobs and a 60-minute timeout.", "updates": "f051"}
+{"id": "u022", "scope": "devops", "key": "alert_channel", "value": "Alerts from Grafana now arrive by email instead of Matrix.", "updates": "f052"}
+{"id": "u023", "scope": "devops", "key": "ventana_actualizacion", "value": "Las actualizaciones del sistema en los servidores pasan al miércoles a las 05:00.", "updates": "f056"}
+{"id": "u024", "scope": "finance", "key": "monthly plan", "value": "From January the monthly budget goes up to 2,600 EUR, with rent at 900.", "updates": "f065"}
+{"id": "u025", "scope": "finance", "key": "fondo_emergencia", "value": "El fondo de emergencia ya está completo: 14.400 EUR.", "updates": "f069"}
+{"id": "u026", "scope": "health", "key": "entrenamiento_horario", "value": "El gimnasio pasa a martes, jueves y sábado a las 19:00.", "updates": "f083"}
+{"id": "u027", "scope": "health", "key": "race_result", "value": "Ran the 10 km in 54:10, a new personal best.", "updates": "f084"}
+{"id": "u028", "scope": "health", "key": "dentista_cambio", "value": "La revisión del dentista se retrasa al 16 de febrero a las 17:00.", "updates": "f085"}
+{"id": "u029", "scope": "gaming", "key": "current_title", "value": "Finished Starfall Frontier; now playing Hollow Lantern.", "updates": "f100"}
+{"id": "u030", "scope": "gaming", "key": "headset_replaced", "value": "The Echo H5 headset broke and was replaced by an Echo H7.", "updates": "f103"}
+{"id": "u031", "scope": "home", "key": "bike_model", "value": "Alex bought a second-hand steel touring bike with 28 inch wheels.", "updates": null}
+{"id": "u032", "scope": "home", "key": "sofa_color", "value": "El sofá nuevo es verde oscuro y llega en marzo.", "updates": null}
+{"id": "u033", "scope": "home", "key": "neighbour_party", "value": "The rooftop party with the building is on June 24.", "updates": null}
+{"id": "u034", "scope": "network", "key": "tv_model", "value": "The television in the bedroom is a 43 inch LED from 2019.", "updates": null}
+{"id": "u035", "scope": "network", "key": "fibra_velocidad", "value": "La fibra contratada es de 600 Mbps simétricos.", "updates": null}
+{"id": "u036", "scope": "projects", "key": "talk_proposal", "value": "Submitted a conference talk about parsing in Rust.", "updates": null}
+{"id": "u037", "scope": "projects", "key": "libro_leido", "value": "Está leyendo un libro sobre historia de la cartografía.", "updates": null}
+{"id": "u038", "scope": "devops", "key": "shell_choice", "value": "Uses the fish shell with a minimal prompt.", "updates": null}
+{"id": "u039", "scope": "devops", "key": "teclado_atajo", "value": "El atajo para abrir la terminal es Super más Intro.", "updates": null}
+{"id": "u040", "scope": "finance", "key": "concert_tickets", "value": "Bought two concert tickets for 84 EUR in total.", "updates": null}
+{"id": "u041", "scope": "finance", "key": "banco_sucursal", "value": "La sucursal del banco cierra los viernes por la tarde.", "updates": null}
+{"id": "u042", "scope": "health", "key": "shoe_size", "value": "Wears size 43 running shoes with a wide fit.", "updates": null}
+{"id": "u043", "scope": "health", "key": "grupo_sanguineo", "value": "Su grupo sanguíneo es cero positivo.", "updates": null}
+{"id": "u044", "scope": "gaming", "key": "board_games", "value": "Owns about twenty board games, mostly cooperative ones.", "updates": null}
+{"id": "u045", "scope": "gaming", "key": "ajedrez", "value": "Juega al ajedrez por correspondencia con su tío.", "updates": null}
+{"id": "u046", "scope": "work", "key": "manager_name", "value": "The new team lead is called Priya.", "updates": null}
+{"id": "u047", "scope": "work", "key": "idioma_curso", "value": "La empresa paga un curso de alemán los lunes.", "updates": null}
+{"id": "u048", "scope": "travel", "key": "passport", "value": "The passport expires in October 2031.", "updates": null}
+{"id": "u049", "scope": "travel", "key": "viaje_lisboa", "value": "El viaje a Lisboa es del 3 al 7 de abril en tren.", "updates": null}
+{"id": "u050", "scope": "preferences", "key": "tea", "value": "Prefers green tea without sugar.", "updates": null}

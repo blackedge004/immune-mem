@@ -1,0 +1,240 @@
+{"id": "h001", "lang": "en", "query": "when do i lift weights", "gold": ["f083"], "related": ["f084"]}
+{"id": "h002", "lang": "en", "query": "what dishes should you avoid in a recipe for me", "gold": ["f151"], "related": ["f150"]}
+{"id": "h003", "lang": "en", "query": "how many hours is hollow lantern", "gold": [], "related": ["f101"]}
+{"id": "h004", "lang": "en", "query": "how long may i play on a tuesday", "gold": ["f104"], "related": ["f100"]}
+{"id": "h005", "lang": "en", "query": "when do my frequent flyer points vanish", "gold": ["f119"], "related": ["f113"]}
+{"id": "h006", "lang": "en", "query": "how much was my last raise in absolute euros", "gold": [], "related": ["f135", "f140"]}
+{"id": "h007", "lang": "en", "query": "how much does the nas cost me in electricity", "gold": [], "related": ["f017", "f015"]}
+{"id": "h008", "lang": "en", "query": "how much ram does pico have", "gold": [], "related": ["f018"]}
+{"id": "h009", "lang": "mix", "query": "trabajo con ramas largas?", "gold": ["f054"], "related": ["f152"]}
+{"id": "h010", "lang": "es", "query": "que suplemento tomo en invierno", "gold": ["f090"], "related": ["f087"]}
+{"id": "h011", "lang": "en", "query": "regex to match an email address", "gold": [], "related": []}
+{"id": "h012", "lang": "en", "query": "explain what a mutex is", "gold": [], "related": []}
+{"id": "h013", "lang": "en", "query": "whats my blood type", "gold": [], "related": ["f082", "f087"]}
+{"id": "h014", "lang": "es", "query": "lo de antes pero mejor", "gold": [], "related": []}
+{"id": "h015", "lang": "es", "query": "que interes me da la cuenta de ahorro", "gold": [], "related": ["f069", "f076"]}
+{"id": "h016", "lang": "es", "query": "cuanto me cuesta mantener a la mascota", "gold": ["f078"], "related": ["f011", "f002"]}
+{"id": "h017", "lang": "es", "query": "que dias toca mojar lo verde del balcon", "gold": ["f013"], "related": []}
+{"id": "h018", "lang": "es", "query": "cuando se me cobra la membresia de la consola", "gold": ["f106"], "related": ["f070"]}
+{"id": "h019", "lang": "mix", "query": "el pipeline de mi checker de yaml se mata solo a la media hora", "gold": ["v006"], "related": ["f047", "f051", "f063", "f035"]}
+{"id": "h020", "lang": "es", "query": "de que marca es la caldera", "gold": [], "related": ["f014"]}
+{"id": "h021", "lang": "mix", "query": "el publish action de mi web peta, dice que no encuentra el layout", "gold": ["v009"], "related": ["f037", "f044", "f054", "v028"]}
+{"id": "h022", "lang": "en", "query": "what does nil pointer dereference mean in go", "gold": [], "related": []}
+{"id": "h023", "lang": "es", "query": "que licencia tiene el cliente movil de la app de mareas", "gold": ["f039"], "related": ["f035", "f038"]}
+{"id": "h024", "lang": "en", "query": "when is the pet's yearly jab appointment", "gold": ["f002"], "related": ["f001", "f078", "v019"]}
+{"id": "h025", "lang": "mix", "query": "cuantos pipelines puedo lanzar a la vez en el runner y cuanto aguantan antes del timeout", "gold": ["f051"], "related": ["f063", "f047", "v006"]}
+{"id": "h026", "lang": "es", "query": "anoche no se hizo el respaldo programado", "gold": ["v038"], "related": ["f027", "f050", "f060", "v002"]}
+{"id": "h027", "lang": "es", "query": "cada cuanto compruebo que los respaldos de verdad se pueden recuperar", "gold": ["f060"], "related": ["f050", "v021"]}
+{"id": "h028", "lang": "es", "query": "cuanto puedo gastar en vacaciones en 2027", "gold": ["f066"], "related": ["f113", "f128"]}
+{"id": "h029", "lang": "en", "query": "what colour is the front door of the flat", "gold": [], "related": ["f007", "f008"]}
+{"id": "h030", "lang": "en", "query": "whats on my bucket list for travel", "gold": ["f128"], "related": ["f066"]}
+{"id": "h031", "lang": "en", "query": "would i buy a new release at 60 euro", "gold": ["f112"], "related": ["f068"]}
+{"id": "h032", "lang": "es", "query": "luz del salpicadero con un neumatico dibujado desde que puse ruedas nuevas", "gold": ["v033"], "related": ["f010", "f003"]}
+{"id": "h033", "lang": "en", "query": "thanks!", "gold": [], "related": []}
+{"id": "h034", "lang": "mix", "query": "que shell uso en el terminal", "gold": ["f154"], "related": ["f145"]}
+{"id": "h035", "lang": "es", "query": "a cuantos grados dejo la calefaccion por la noche", "gold": ["f005"], "related": ["f021"]}
+{"id": "h036", "lang": "es", "query": "cuantas estrellas tiene el repo de tidal", "gold": [], "related": ["f035", "f046"]}
+{"id": "h037", "lang": "mix", "query": "cual es la clave de cifrado del repo de restic", "gold": [], "related": ["f027", "f058", "v021"]}
+{"id": "h038", "lang": "mix", "query": "cuanto pesa la cache de build y cuando se limpia", "gold": ["f063"], "related": ["v006", "f051"]}
+{"id": "h039", "lang": "en", "query": "what dpi do i use on the kestrel w2", "gold": [], "related": ["f099", "f098"]}
+{"id": "h040", "lang": "en", "query": "book the car thing for may", "gold": ["f004"], "related": ["f003", "f073"]}
+{"id": "h041", "lang": "en", "query": "how much free room does the console have", "gold": ["f097"], "related": ["v012", "f107"]}
+{"id": "h042", "lang": "en", "query": "what programming languages does the job use", "gold": ["f131"], "related": []}
+{"id": "h043", "lang": "es", "query": "cuanto va al casero cada mes", "gold": ["f065"], "related": ["f007"]}
+{"id": "h044", "lang": "mix", "query": "uno de los services del cluster del job se reinicia cada poco, lo mata el kernel por comerse la ram de la jvm", "gold": ["v040"], "related": ["f131"]}
+{"id": "h045", "lang": "es", "query": "ahora si", "gold": [], "related": []}
+{"id": "h046", "lang": "es", "query": "cuanta gente usa la app de mareas", "gold": ["f046"], "related": ["f077", "f033"]}
+{"id": "h047", "lang": "en", "query": "how do i reverse a linked list in python", "gold": [], "related": []}
+{"id": "h048", "lang": "en", "query": "continue", "gold": [], "related": []}
+{"id": "h049", "lang": "es", "query": "cuando es mi cumpleanos", "gold": [], "related": ["f075"]}
+{"id": "h050", "lang": "es", "query": "en que idioma te hablo y en cual escribes los docs", "gold": ["f153"], "related": ["f152", "f147"]}
+{"id": "h051", "lang": "en", "query": "whats my time target for the spring race", "gold": ["f084"], "related": ["f083"]}
+{"id": "h052", "lang": "mix", "query": "alguien desde fuera puede llegar al login remoto de mis servers", "gold": ["f030"], "related": ["f031", "f022"]}
+{"id": "h053", "lang": "es", "query": "cual es el telefono del veterinario", "gold": [], "related": ["f002"]}
+{"id": "h054", "lang": "es", "query": "cuanto cuesta el vps del servidor de tidal", "gold": [], "related": ["f070", "f055"]}
+{"id": "h055", "lang": "en", "query": "when do i fly in spring", "gold": ["f113"], "related": ["f124", "f120", "f119"]}
+{"id": "h056", "lang": "es", "query": "con que tarjeta pago suscripciones online", "gold": ["f072"], "related": ["f123", "f070"]}
+{"id": "h057", "lang": "mix", "query": "mi servicio da permission denied al guardar archivos en el bind mount del mini pc", "gold": ["v029"], "related": ["f049", "f019"]}
+{"id": "h058", "lang": "es", "query": "quien manda el post diario de mareas y donde corre", "gold": ["f036"], "related": ["f043", "v008"]}
+{"id": "h059", "lang": "mix", "query": "el tunel en datos moviles pone connected pero no carga nada", "gold": ["v005"], "related": ["f022", "f030", "f018", "v020", "v030"]}
+{"id": "h060", "lang": "es", "query": "como funcionan los closures en javascript", "gold": [], "related": []}
+{"id": "h061", "lang": "mix", "query": "forge se ha quedado sin sitio y la mitad de los containers se caen", "gold": ["v004"], "related": ["f057", "f059", "f019", "f049"]}
+{"id": "h062", "lang": "es", "query": "la app de pesca muestra la pleamar 60 minutos mal desde el domingo del cambio de hora", "gold": ["v026"], "related": ["f033", "f036", "f043", "f041"]}
+{"id": "h063", "lang": "es", "query": "como protejo mi cuenta con segundo factor", "gold": ["f158"], "related": ["v037"]}
+{"id": "h064", "lang": "en", "query": "ok go on", "gold": [], "related": []}
+{"id": "h065", "lang": "mix", "query": "me he quedado fuera de la pi por remote shell justo tras tocar la config del daemon", "gold": ["v014"], "related": ["f031", "f018", "v023"]}
+{"id": "h066", "lang": "es", "query": "que lenguaje usa el backend de la app de pesca y que paso con la version antigua", "gold": ["f041", "f034"], "related": ["f033", "f046", "v007"]}
+{"id": "h067", "lang": "es", "query": "puedo tomar un cafe a las 5 de la tarde", "gold": ["f096"], "related": ["f081", "f156"]}
+{"id": "h068", "lang": "es", "query": "como paso un string a int en java", "gold": [], "related": []}
+{"id": "h069", "lang": "en", "query": "which controller has the better buttons", "gold": ["f102"], "related": ["v011"]}
+{"id": "h070", "lang": "es", "query": "a que hora se sube la copia al exterior", "gold": ["f027"], "related": ["f050", "v038", "v002"]}
+{"id": "h071", "lang": "en", "query": "people who have been on the diary app since the early days get a crash when they update", "gold": ["v007"], "related": ["f033", "f034", "f041"]}
+{"id": "h072", "lang": "mix", "query": "como sale mi web a produccion cuando hago push", "gold": ["f037"], "related": ["f044", "v009"]}
+{"id": "h073", "lang": "es", "query": "como evito pagar roaming", "gold": ["f126"], "related": ["v039"]}
+{"id": "h074", "lang": "en", "query": "whats my four legged friend called again, the one that panics at lightning noises", "gold": ["f001"], "related": ["f002", "f011", "f012", "f120", "f078", "v019"]}
+{"id": "h075", "lang": "es", "query": "mmm no entiendo", "gold": [], "related": []}
+{"id": "h076", "lang": "es", "query": "que le pongo de cenar a la peluda", "gold": ["f011"], "related": ["f001", "f078"]}
+{"id": "h077", "lang": "mix", "query": "cuando sale el hito grande de mi tool de validacion y que features trae", "gold": ["f042"], "related": ["f035", "f047"]}
+{"id": "h078", "lang": "en", "query": "what time do i have to be asleep", "gold": ["f081"], "related": ["f096", "f159"]}
+{"id": "h079", "lang": "es", "query": "que cafe compro", "gold": ["f156"], "related": ["f096"]}
+{"id": "h080", "lang": "mix", "query": "tras hacer power cycle a la pi ningun aparato de casa abre webs aunque el router va bien", "gold": ["v001"], "related": ["f018", "f028", "f026", "f020"]}
+{"id": "h081", "lang": "en", "query": "if my main mouse dies whats the spare", "gold": ["f108"], "related": ["f098"]}
+{"id": "h082", "lang": "es", "query": "me duele la zona baja de la espalda despues de semanas currando desde casa", "gold": ["v034"], "related": ["f086", "f092", "f130", "f094"]}
+{"id": "h083", "lang": "en", "query": "what seat did i get on the skyline flight", "gold": [], "related": ["f113", "f119"]}
+{"id": "h084", "lang": "es", "query": "donde me avisan cuando algo se rompe", "gold": ["f052"], "related": ["f059", "v025"]}
+{"id": "h085", "lang": "en", "query": "whats the admin password for the router", "gold": [], "related": ["f020"]}
+{"id": "h086", "lang": "mix", "query": "el job de snapshots de las 3am se aborta siempre, el pool esta lleno hasta arriba", "gold": ["v002"], "related": ["f027", "f050", "f017", "f059", "f067", "v038"]}
+{"id": "h087", "lang": "en", "query": "how did my last pay negotiation go", "gold": ["f135"], "related": ["f140"]}
+{"id": "h088", "lang": "mix", "query": "que corre antes de aceptar cada commit", "gold": ["f064"], "related": ["f152", "v015"]}
+{"id": "h089", "lang": "en", "query": "the second one", "gold": [], "related": []}
+{"id": "h090", "lang": "en", "query": "whats the tidal ios minimum version", "gold": [], "related": ["f038", "f033"]}
+{"id": "h091", "lang": "es", "query": "dale", "gold": [], "related": []}
+{"id": "h092", "lang": "en", "query": "what does the static keyword do in c", "gold": [], "related": []}
+{"id": "h093", "lang": "en", "query": "what weight do i bench", "gold": [], "related": ["f083"]}
+{"id": "h094", "lang": "mix", "query": "desde el portatil con la vpn no abro el nombre del nas aunque la ip si responde", "gold": ["v030"], "related": ["f023", "f022", "f018", "f017", "v005", "v020"]}
+{"id": "h095", "lang": "es", "query": "cuanto me falta de hipoteca", "gold": [], "related": ["f007", "f065"]}
+{"id": "h096", "lang": "en", "query": "what is a race condition", "gold": [], "related": []}
+{"id": "h097", "lang": "en", "query": "am i covered if i get sick abroad", "gold": ["f118"], "related": []}
+{"id": "h098", "lang": "mix", "query": "que corre en la placa arm pequena con la sd", "gold": ["f018"], "related": ["f022", "f028", "v023", "v001"]}
+{"id": "h099", "lang": "es", "query": "cuando hay que presentar la declaracion de la renta", "gold": ["f071"], "related": ["f077"]}
+{"id": "h100", "lang": "es", "query": "cuando me toca ir a que me traten la espalda", "gold": ["f092", "f086"], "related": ["v034"]}
+{"id": "h101", "lang": "es", "query": "cuantos pasos tengo que andar al dia", "gold": ["f094"], "related": ["f093"]}
+{"id": "h102", "lang": "mix", "query": "que numero meto en el peer conf como endpoint del tunel", "gold": ["f022"], "related": ["f030", "v005", "f018"]}
+{"id": "h103", "lang": "en", "query": "wait undo that", "gold": [], "related": []}
+{"id": "h104", "lang": "es", "query": "veo las citas por duplicado en la agenda", "gold": ["v036"], "related": []}
+{"id": "h105", "lang": "es", "query": "con que se va a construir la app de recetas", "gold": ["f045"], "related": ["f040"]}
+{"id": "h106", "lang": "es", "query": "a que horas me sale barata la electricidad para poner la lavadora", "gold": ["f015"], "related": []}
+{"id": "h107", "lang": "en", "query": "whats the cap theorem", "gold": [], "related": []}
+{"id": "h108", "lang": "en", "query": "how much did my last getaway cost", "gold": ["f117"], "related": []}
+{"id": "h109", "lang": "es", "query": "cuanto me cuesta ir a la oficina", "gold": ["f144"], "related": ["f130"]}
+{"id": "h110", "lang": "en", "query": "what time does gull post on weekends", "gold": [], "related": ["f036", "f043"]}
+{"id": "h111", "lang": "en", "query": "yes", "gold": [], "related": []}
+{"id": "h112", "lang": "es", "query": "cuando me tienen que mirar la calefaccion de gas", "gold": ["f014"], "related": []}
+{"id": "h113", "lang": "en", "query": "explain the rust borrow checker like im five", "gold": [], "related": []}
+{"id": "h114", "lang": "es", "query": "cuanto quiero guardar en 2027 y cuando se transfiere", "gold": ["f076"], "related": ["f065", "f069"]}
+{"id": "h115", "lang": "en", "query": "where do i work", "gold": ["f129"], "related": []}
+{"id": "h116", "lang": "es", "query": "que version de kubernetes tiene el cluster del curro", "gold": [], "related": ["f131", "f139"]}
+{"id": "h117", "lang": "en", "query": "how do i pay for hotels", "gold": ["f123"], "related": ["f072"]}
+{"id": "h118", "lang": "es", "query": "las fotos de mi pagina personal no cargan, solo sale el icono roto", "gold": ["v028"], "related": ["f044", "f037", "v009"]}
+{"id": "h119", "lang": "es", "query": "los suscriptores recibieron la tabla de mareas dos veces esta manana", "gold": ["v008"], "related": ["f036", "f043", "f049"]}
+{"id": "h120", "lang": "en", "query": "nope not that one", "gold": [], "related": []}
+{"id": "h121", "lang": "en", "query": "do it again but shorter", "gold": [], "related": []}
+{"id": "h122", "lang": "es", "query": "que dia caduca el abono de tren", "gold": [], "related": ["f144"]}
+{"id": "h123", "lang": "es", "query": "tras subir de version el servidor git me da pagina de puerta de enlace mala", "gold": ["v022"], "related": ["f019", "f061", "f056"]}
+{"id": "h124", "lang": "es", "query": "cuando toca renovar la poliza del coche", "gold": ["f009"], "related": ["f073", "f003"]}
+{"id": "h125", "lang": "es", "query": "por que la app de la tele funciona aunque tengo bloqueo de publicidad", "gold": ["f028"], "related": ["f018", "v001"]}
+{"id": "h126", "lang": "en", "query": "how should i pack for a weekend away", "gold": ["f115"], "related": ["f121"]}
+{"id": "h127", "lang": "mix", "query": "a los visitantes de mi blog les sale un warning de seguridad, el candado esta caducado", "gold": ["v003"], "related": ["f053", "f058", "f044", "f037", "v028"]}
+{"id": "h128", "lang": "en", "query": "how much can i blow on videogames monthly", "gold": ["f068"], "related": ["f112", "f074"]}
+{"id": "h129", "lang": "en", "query": "what drug cant i take", "gold": ["f082"], "related": []}
+{"id": "h130", "lang": "mix", "query": "cuanto tarda el ci en ponerse verde en mi tool de validacion", "gold": ["f047"], "related": ["f051", "f063", "v006", "f035"]}
+{"id": "h131", "lang": "es", "query": "cuando es mejor momento para programar lo dificil", "gold": ["f159"], "related": ["f081"]}
+{"id": "h132", "lang": "es", "query": "donde esta la llave para descifrar mis credenciales del repo", "gold": ["f058"], "related": ["f158", "v021"]}
+{"id": "h133", "lang": "en", "query": "whats my best 5k time", "gold": [], "related": ["f084"]}
+{"id": "h134", "lang": "en", "query": "which game on my wishlist is top priority", "gold": [], "related": ["f101", "f112"]}
+{"id": "h135", "lang": "en", "query": "how long is the walking trip next september", "gold": ["f116"], "related": []}
+{"id": "h136", "lang": "es", "query": "que comandos acepta el robot de discord", "gold": ["f043"], "related": ["f036", "v008"]}
+{"id": "h137", "lang": "es", "query": "explica oauth2 en dos frases", "gold": [], "related": []}
+{"id": "h138", "lang": "es", "query": "no, lo otro", "gold": [], "related": []}
+{"id": "h139", "lang": "en", "query": "how many downloads per week does gleam-lint get", "gold": [], "related": ["f035", "f042"]}
+{"id": "h140", "lang": "en", "query": "whats the return flight time on 27 april", "gold": [], "related": ["f113"]}
+{"id": "h141", "lang": "en", "query": "how much do i pay monthly for music", "gold": ["f070"], "related": ["f106", "f072"]}
+{"id": "h142", "lang": "en", "query": "whats the price of the tidal premium plan", "gold": [], "related": ["f046", "f077"]}
+{"id": "h143", "lang": "en", "query": "whats danas phone number", "gold": [], "related": ["f132"]}
+{"id": "h144", "lang": "en", "query": "difference between git rebase and merge", "gold": [], "related": []}
+{"id": "h145", "lang": "es", "query": "cuando estoy conectado a lo del curro no llego a mis cosas de casa", "gold": ["v020"], "related": ["f138", "f022", "v005", "v030"]}
+{"id": "h146", "lang": "es", "query": "el mando de repuesto mueve el cursor solo sin tocarlo", "gold": ["v011"], "related": ["f102"]}
+{"id": "h147", "lang": "en", "query": "how should i word git history entries", "gold": ["f152"], "related": ["f153", "f054"]}
+{"id": "h148", "lang": "en", "query": "who minds the pup while im gone and how much", "gold": ["f120"], "related": ["f001"]}
+{"id": "h149", "lang": "en", "query": "repeat the last one", "gold": [], "related": []}
+{"id": "h150", "lang": "en", "query": "whats the name of the dentists receptionist", "gold": [], "related": ["f085"]}
+{"id": "h151", "lang": "es", "query": "de que ano y color es mi coche", "gold": ["f003"], "related": ["f004", "f009", "f010", "v018"]}
+{"id": "h152", "lang": "es", "query": "en que puerto escucha jellyfin", "gold": [], "related": ["f019"]}
+{"id": "h153", "lang": "en", "query": "what camera do i take on trips and where do the pics go", "gold": ["f127"], "related": ["f149", "f017"]}
+{"id": "h154", "lang": "es", "query": "a que hora sale el vuelo de vuelta de porto azul", "gold": [], "related": ["f113"]}
+{"id": "h155", "lang": "en", "query": "ok", "gold": [], "related": []}
+{"id": "h156", "lang": "es", "query": "a que hora se calla el telefono", "gold": ["f157"], "related": ["v025"]}
+{"id": "h157", "lang": "mix", "query": "donde dejo el yaml de un service nuevo en el mini pc", "gold": ["f049"], "related": ["f019", "v029"]}
+{"id": "h158", "lang": "es", "query": "donde guardo juegos viejos para liberar sitio", "gold": ["f107"], "related": ["f097", "v012"]}
+{"id": "h159", "lang": "es", "query": "cual es mi proxima compra de piezas de ordenador", "gold": ["f067"], "related": ["f017"]}
+{"id": "h160", "lang": "es", "query": "que meto en la maleta siempre", "gold": ["f121"], "related": ["f115", "f099"]}
+{"id": "h161", "lang": "en", "query": "which days must i be in person", "gold": ["f130", "f144"], "related": ["f138"]}
+{"id": "h162", "lang": "en", "query": "what version of postgres does the work stack use", "gold": [], "related": ["f131", "f041"]}
+{"id": "h163", "lang": "es", "query": "que es la inyeccion de dependencias", "gold": [], "related": []}
+{"id": "h164", "lang": "es", "query": "cambie la credencial del repositorio de respaldos y ahora no me deja leer nada", "gold": ["v021"], "related": ["f050", "f060", "f058", "f027"]}
+{"id": "h165", "lang": "es", "query": "cual es el ultimo build de la app del diario de pesca", "gold": ["f033"], "related": ["f034", "f054", "f038"]}
+{"id": "h166", "lang": "es", "query": "cual es la clave de la wifi de invitados", "gold": [], "related": ["f025"]}
+{"id": "h167", "lang": "es", "query": "donde guardaban los datos las versiones viejas de la app diario", "gold": ["f034"], "related": ["f033", "v007", "f041"]}
+{"id": "h168", "lang": "mix", "query": "cada cuanto se renuevan solos los certificados ssl", "gold": ["f053"], "related": ["v003"]}
+{"id": "h169", "lang": "es", "query": "cuanto me cuesta el coche al ano en total, seguro incluido", "gold": ["f073", "f009"], "related": ["f004", "f003"]}
+{"id": "h170", "lang": "mix", "query": "como se llama el server donde hablo con los colegas jugando", "gold": ["f110"], "related": ["v032"]}
+{"id": "h171", "lang": "en", "query": "bash one liner to find the biggest files", "gold": [], "related": []}
+{"id": "h172", "lang": "en", "query": "when do i need to renew my travel doc", "gold": ["f114"], "related": []}
+{"id": "h173", "lang": "es", "query": "a que porcentaje me avisa de que se llena el servidor", "gold": ["f059"], "related": ["v004", "f052"]}
+{"id": "h174", "lang": "en", "query": "what game am i into with friends right now", "gold": ["f100"], "related": ["f104", "f110"]}
+{"id": "h175", "lang": "en", "query": "when do i talk with my boss privately", "gold": ["f132"], "related": []}
+{"id": "h176", "lang": "es", "query": "que talla de zapatillas uso para correr", "gold": [], "related": ["f084"]}
+{"id": "h177", "lang": "es", "query": "cuantos kilometros hay hasta la sierra en la escapada de verano", "gold": ["f122"], "related": []}
+{"id": "h178", "lang": "mix", "query": "cual es la ip del servidor de ficheros y como estan montados los discos", "gold": ["f017"], "related": ["f067", "f023", "f024", "f027", "f050"]}
+{"id": "h179", "lang": "es", "query": "que deporte veo los sabados", "gold": ["f160"], "related": []}
+{"id": "h180", "lang": "en", "query": "sql inner join vs left join", "gold": [], "related": []}
+{"id": "h181", "lang": "en", "query": "tcp vs udp", "gold": [], "related": []}
+{"id": "h182", "lang": "mix", "query": "desde que toque el firmware del gateway la laser no sale en la lista", "gold": ["v017"], "related": ["f029", "f026", "f020"]}
+{"id": "h183", "lang": "en", "query": "how many days off do i still have to take before they vanish", "gold": ["f136"], "related": []}
+{"id": "h184", "lang": "es", "query": "perfecto gracias", "gold": [], "related": []}
+{"id": "h185", "lang": "en", "query": "how much do i make from side stuff", "gold": ["f077"], "related": ["f046", "f071"]}
+{"id": "h186", "lang": "es", "query": "a que hora saco a la perra por la manana", "gold": ["f012"], "related": ["f001"]}
+{"id": "h187", "lang": "en", "query": "whats the wifi password", "gold": [], "related": ["f025"]}
+{"id": "h188", "lang": "es", "query": "como se llama mi seguro veterinario", "gold": [], "related": ["f078"]}
+{"id": "h189", "lang": "en", "query": "how should you format answers for me", "gold": ["f147"], "related": ["f153"]}
+{"id": "h190", "lang": "mix", "query": "mi linter de rust peta en el pc con windows por las barras de los directorios", "gold": ["v027"], "related": ["f035", "f047"]}
+{"id": "h191", "lang": "es", "query": "que presion le pongo a las ruedas", "gold": ["f010"], "related": ["v033", "f003"]}
+{"id": "h192", "lang": "en", "query": "which hotel in porto azul is booked", "gold": [], "related": ["f113", "f123"]}
+{"id": "h193", "lang": "es", "query": "cuanto cobro al ano", "gold": ["f140"], "related": ["f135"]}
+{"id": "h194", "lang": "es", "query": "cuando se parchean solos los servidores", "gold": ["f056"], "related": ["f062"]}
+{"id": "h195", "lang": "en", "query": "what do i code in", "gold": ["f145"], "related": ["f154"]}
+{"id": "h196", "lang": "es", "query": "en el online de la consola me sale el tipo de conexion mas restrictivo", "gold": ["v031"], "related": ["f025", "f110", "f104", "v024"]}
+{"id": "h197", "lang": "en", "query": "can i work on my own app on the office computer", "gold": ["f134"], "related": ["f145"]}
+{"id": "h198", "lang": "es", "query": "mi boveda de claves me crea versiones en conflicto", "gold": ["v037"], "related": ["f158"]}
+{"id": "h199", "lang": "es", "query": "hazlo", "gold": [], "related": []}
+{"id": "h200", "lang": "mix", "query": "cual es mi plan si se muere el nas, cuantas copias y donde", "gold": ["f050"], "related": ["f027", "f060", "f017", "v002", "v021"]}
+{"id": "h201", "lang": "es", "query": "mi moka burbujea pero el liquido oscuro no llega arriba", "gold": ["v035"], "related": ["f016", "f156"]}
+{"id": "h202", "lang": "mix", "query": "puedo dejar el wireguard puesto mientras estoy en el remote del trabajo", "gold": ["f138"], "related": ["v020"]}
+{"id": "h203", "lang": "es", "query": "la consola dice que no queda sitio y casi no tengo nada instalado", "gold": ["v012"], "related": ["f097", "f107"]}
+{"id": "h204", "lang": "es", "query": "cuanto aguanta todo si se va la luz", "gold": ["f024"], "related": ["v010", "f017"]}
+{"id": "h205", "lang": "es", "query": "sigue", "gold": [], "related": []}
+{"id": "h206", "lang": "es", "query": "sisi eso mismo", "gold": [], "related": []}
+{"id": "h207", "lang": "en", "query": "explain big o of quicksort", "gold": [], "related": []}
+{"id": "h208", "lang": "es", "query": "que fuente y colores uso", "gold": ["f146"], "related": []}
+{"id": "h209", "lang": "en", "query": "what is idempotency in rest apis", "gold": [], "related": []}
+{"id": "h210", "lang": "es", "query": "vale y ahora?", "gold": [], "related": []}
+{"id": "h211", "lang": "en", "query": "whats the dogs microchip number", "gold": [], "related": ["f001", "f002"]}
+{"id": "h212", "lang": "en", "query": "when is the next oil change for the car", "gold": [], "related": ["f003", "f073", "f004"]}
+{"id": "h213", "lang": "es", "query": "como se llama la red inalambrica de casa para darsela a una visita", "gold": ["f025"], "related": ["v024", "v031"]}
+{"id": "h214", "lang": "es", "query": "mis colegas dicen que no me escuchan en la partida", "gold": ["v032"], "related": ["f103", "f110", "f097", "f100"]}
+{"id": "h215", "lang": "es", "query": "con quien hablo si algo falla en cobros", "gold": ["f142"], "related": ["f131"]}
+{"id": "h216", "lang": "es", "query": "como se hace un pull request en github", "gold": [], "related": []}
+{"id": "h217", "lang": "es", "query": "la peli va a tirones en la tele del salon", "gold": ["v016"], "related": ["f019"]}
+{"id": "h218", "lang": "en", "query": "which pointing device goes in my bag when i travel", "gold": ["f099"], "related": ["f121", "f098"]}
+{"id": "h219", "lang": "es", "query": "cuando sale el modulo en el que trabajo", "gold": ["f137"], "related": ["f131"]}
+{"id": "h220", "lang": "es", "query": "mis bombillas y enchufes wifi no hay manera de emparejarlos", "gold": ["v024"], "related": ["f021", "f025", "v031"]}
+{"id": "h221", "lang": "mix", "query": "puedo entrar al mini pc con passphrase", "gold": ["f031"], "related": ["v014", "f030"]}
+{"id": "h222", "lang": "es", "query": "el coche amanecio muerto despues de dejarlo 7 dias en la terminal", "gold": ["v018"], "related": ["f003"]}
+{"id": "h223", "lang": "en", "query": "what gadget do i use for fps games on the desk", "gold": ["f098"], "related": ["f099", "f108"]}
+{"id": "h224", "lang": "en", "query": "what do i wear for team chat", "gold": ["f103"], "related": ["v032"]}
+{"id": "h225", "lang": "es", "query": "la raspi no levanta desde que se fue la luz un momento", "gold": ["v023"], "related": ["f018", "f024", "v001"]}
+{"id": "h226", "lang": "mix", "query": "parpadearon las luces un segundo y el nas se apago igual", "gold": ["v010"], "related": ["f024", "f017"]}
+{"id": "h227", "lang": "mix", "query": "los smart plugs llegan al servidor de ficheros?", "gold": ["f021"], "related": ["v024", "f017"]}
+{"id": "h228", "lang": "en", "query": "when would i buy another plane ticket to the april city", "gold": ["f124"], "related": ["f113"]}
+{"id": "h229", "lang": "mix", "query": "mi pipeline no puede firmar commits, se queda colgado esperando algo", "gold": ["v015"], "related": ["f064", "f051", "f054", "f058"]}
+{"id": "h230", "lang": "en", "query": "what do i do on weekends with a camera", "gold": ["f149"], "related": ["f127"]}
+{"id": "h231", "lang": "es", "query": "cuanto gasto en cenas y cine", "gold": ["f074"], "related": ["f065", "f068"]}
+{"id": "h232", "lang": "mix", "query": "mi movil no paraba de sonar con alerts de monitoring, un aluvion", "gold": ["v025"], "related": ["f052", "f059", "f157"]}
+{"id": "h233", "lang": "en", "query": "when is my next pager duty", "gold": ["f133"], "related": []}
+{"id": "h234", "lang": "en", "query": "how to center a div", "gold": [], "related": []}
+{"id": "h235", "lang": "es", "query": "el perro no para de rascarse y tiene zonas rojas en la piel", "gold": ["v019"], "related": ["f001", "f078", "f002"]}
+{"id": "h236", "lang": "es", "query": "despues de sacar version el kafka del curro se atrasa cada vez mas con los mensajes", "gold": ["v013"], "related": ["f131"]}
+{"id": "h237", "lang": "en", "query": "whats the public ip of the lighthouse vm", "gold": [], "related": ["f055", "f061"]}
+{"id": "h238", "lang": "en", "query": "what did the physio recommend for posture while working", "gold": ["f086"], "related": ["v034", "f092"]}
+{"id": "h239", "lang": "mix", "query": "aterrice y el movil no tiene internet con la tarjeta virtual de datos, wtf", "gold": ["v039"], "related": ["f126", "f125", "f113"]}
+{"id": "h240", "lang": "es", "query": "cuanta memoria tiene la maquina publica en la nube", "gold": ["f061"], "related": ["f055"]}
